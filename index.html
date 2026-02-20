@@ -1,0 +1,336 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Luna Nails – Manikűr & Pedikűr</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professzionális manikűr és pedikűr – Luna Nails.">
+  <link rel="icon" type="image/png" href="pic/newlogo.png">
+  <link rel="shortcut icon" href="pic/newlogo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =========================
+     Loader
+========================= -->
+<div id="loader" aria-hidden="true">
+  <img class="logo-loader" src="pic/newlogo.png" alt="Luna Nails logó">
+</div>
+
+<!-- =========================
+     Cookie Banner
+========================= -->
+<aside id="cookie-banner" aria-label="Cookie tájékoztató">
+  <p>Az oldal sütiket használ. <a href="cookie.html">Cookie szabályzat</a></p>
+  <div class="cookie-actions">
+    <button id="rejectCookies" class="btn cookie-btn outline" type="button">Elutasítom</button>
+    <button id="acceptCookies" class="btn cookie-btn" type="button">Elfogadom</button>
+  </div>
+</aside>
+
+<!-- =========================
+     Header / Navigation
+========================= -->
+<header>
+  <nav class="navbar" aria-label="Fő navigáció">
+    <a class="logo-brand" href="#home" aria-label="Luna Nails kezdőlap">
+      <img src="pic/newlogo.png" alt="Luna Nails logó">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Kezdőlap</a></li>
+      <li><a href="#services">Szolgáltatások</a></li>
+      <li><a href="#about">Rólam</a></li>
+      <li><a href="#works">Munkáim</a></li>
+      <li><a href="#prices">Árlista</a></li>
+      <li><a href="#contact">Kapcsolat</a></li>
+    </ul>
+
+    <div class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<!-- =========================
+     Main Content
+========================= -->
+<main>
+
+<!-- =========================
+     Hero
+========================= -->
+<section id="home" class="section hero">
+  <div class="hero-text fade-in">
+    <h1>Prémium körmök,<br>nőies stílus</h1>
+    <p>Manikűr és pedikűr igényes, nyugodt környezetben.</p>
+
+    <div class="hero-buttons">
+      <a href="#prices" class="btn outline">Árlista</a>
+      <a href="#contact" class="btn">Időpontfoglalás</a>
+    </div>
+  </div>
+
+  <div class="hero-hand">
+    <img src="pic/nails.png" alt="Manikűr kéz">
+  </div>
+</section>
+
+<!-- =========================
+     Services
+========================= -->
+<section id="services" class="section services">
+  <h2>Szolgáltatások</h2>
+
+  <div class="services-wrap">
+    <div class="service-tile gel">
+      <div class="service-content">
+        <h3>Gél lakk</h3>
+        <p>Tartós lakk, prémium anyagokkal, hibátlan megjelenés akár heteken át.</p>
+      </div>
+    </div>
+
+    <div class="service-tile build">
+      <div class="service-content">
+        <h3>Műköröm építés</h3>
+        <p>Formázott, egyedi körmök prémium technikával.</p>
+      </div>
+    </div>
+
+    <div class="service-tile pedi">
+      <div class="service-content">
+        <h3>Manikűr, Pedikűr</h3>
+        <p>Ápolt, esztétikus, tiszta érzetével.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     About
+========================= -->
+<section id="about" class="section about">
+  <div class="about-media">
+    <div class="about-image"></div>
+  </div>
+
+  <div class="about-text">
+    <h2>Rólam</h2>
+    <p>
+      Több éve foglalkozom manikűrrel, pedikűrrel és műköröm építéssel, számomra ez nem
+      csupán munka, hanem valódi szenvedély. Hiszek abban, hogy az ápolt,
+      igényes körmök magabiztosságot adnak és hozzájárulnak a mindennapi
+      jó közérzethez.
+    </p>
+    <p>
+      Munkám során kiemelten figyelek a precíz kivitelezésre, a higiéniai
+      előírások betartására és arra, hogy vendégeim nyugodt, barátságos
+      környezetben kapcsolódhassanak ki. Célom, hogy mindenki elégedetten,
+      mosollyal az arcán távozzon.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+     Works / Gallery
+========================= -->
+<section class="works" id="works">
+  <h2>Munkáim</h2>
+
+  <div class="carousel">
+    <button class="nav prev">‹</button>
+
+    <div class="viewport">
+      <div class="track">
+
+        <div class="item">
+          <img src="pic/work (1).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+        <div class="item">
+          <img src="pic/work (2).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+        <div class="item">
+          <img src="pic/work (3).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+        <div class="item">
+          <img src="pic/work (4).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+        <div class="item">
+          <img src="pic/work (5).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+        <div class="item">
+          <img src="pic/work (6).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+        <div class="item">
+          <img src="pic/work (7).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+        <div class="item">
+          <img src="pic/work (8).avif" alt="">
+          <svg class="zoom-icon" viewBox="0 0 24 24">
+            <path d="M9.5 3a6.5 6.5 0 0 1 5.2 10.4l4.45 4.45-1.4 1.4-4.45-4.45A6.5 6.5 0 1 1 9.5 3Zm0 2A4.5 4.5 0 1 0 9.5 14 4.5 4.5 0 0 0 9.5 5Z"/>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+
+    <button class="nav next">›</button>
+  </div>
+</section>
+
+<!-- =========================
+     Lightbox
+========================= -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <span class="close">×</span>
+  <img id="lightbox-img" alt="Nagyított kép">
+</div>
+
+
+<!-- =========================
+     Prices
+========================= -->
+<section id="prices" class="section prices">
+  <h2>Árlista</h2>
+  <p class="prices-subtitle">Áraink tájékoztató jellegűek, egyedi igények esetén változhatnak</p>
+
+  <div class="price-grid">
+
+    <div class="price-card">
+      <h3>Gél lakk</h3>
+      <ul>
+        <li>Gél lakkozás <span>8 000 Ft</span></li>
+        <li>Erősített gél lakk <span>9 000 Ft</span></li>
+        <li>French / Babyboomer <span>+1 000 Ft</span></li>
+        <li>Díszítés (alkalmanként) <span>+500 Ft</span></li>
+      </ul>
+    </div>
+
+    <div class="price-card featured">
+      <h3>Műköröm építés</h3>
+      <ul>
+        <li>Új szett (S–M méret) <span>12 000 Ft</span></li>
+        <li>Új szett (L–XL méret) <span>14 000 Ft</span></li>
+        <li>Töltés <span>10 000 Ft</span></li>
+        <li>Extrém forma / hossz <span>+2 000 Ft</span></li>
+      </ul>
+    </div>
+
+    <div class="price-card">
+      <h3>Manikűr & Pedikűr</h3>
+      <ul>
+        <li>Klasszikus manikűr <span>4 500 Ft</span></li>
+        <li>Gépi manikűr <span>5 500 Ft</span></li>
+        <li>Pedikűr <span>10 000 Ft</span></li>
+        <li>Gyógypedikűr <span>12 000 Ft</span></li>
+      </ul>
+    </div>
+
+    <div class="price-card">
+      <h3>Extra szolgáltatások</h3>
+      <ul>
+        <li>Köröm javítás <span>1 000 Ft</span></li>
+        <li>Régi anyag eltávolítás <span>3 000 Ft</span></li>
+        <li>Matricák / strassz <span>+500 Ft</span></li>
+        <li>Időpont lemondás 24 órán belül <span>50%</span></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================
+     Contact
+========================= -->
+<section id="contact" class="section contact">
+  <h2>Kapcsolat</h2>
+
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <h3>Elérhetőségek</h3>
+
+      <a class="contact-item" href="https://maps.google.com/?q=Budapest,+Példa+utca+12" aria-label="Cím" target="_blank" rel="noopener noreferrer">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2a7 7 0 0 0-7 7c0 5.24 5.35 11.58 6.22 12.58a1 1 0 0 0 1.56 0C13.65 20.58 19 14.24 19 9a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"></path>
+          </svg>
+        </span>
+        <span>Budapest, Példa utca 12.</span>
+      </a>
+
+      <a class="contact-item" href="mailto:info@lunanails.hu" aria-label="Email">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H3Zm0 2h18v.32L12 13 3 7.32V7Zm0 2.8 8.4 5.3a1 1 0 0 0 1.2 0L21 9.8V17H3V9.8Z"></path>
+          </svg>
+        </span>
+        <span>info@lunanails.hu</span>
+      </a>
+
+      <a class="contact-item" href="tel:+36301234567" aria-label="Telefonszám">
+        <span class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M6.62 10.79a15.46 15.46 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.32.56 3.57.56a1 1 0 0 1 1 1V21a1 1 0 0 1-1 1C10.85 22 2 13.15 2 2a1 1 0 0 1 1-1h4.5a1 1 0 0 1 1 1c0 1.25.19 2.45.56 3.57a1 1 0 0 1-.24 1.02l-2.2 2.2Z"></path>
+          </svg>
+        </span>
+        <span>+36 30 123 4567</span>
+      </a>
+    </div>
+
+    <form action="https://formsubmit.co/EMAIL@CIM.HU" method="POST">
+      <input type="hidden" name="_next" value="thanks.html">
+      <input type="hidden" name="_captcha" value="false">
+
+      <input type="text" name="name" placeholder="Név" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="message" placeholder="Üzenet" required></textarea>
+
+      <button class="btn">Üzenet küldése</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================
+     Footer
+========================= -->
+<footer>© 2026 Luna Nails <a href="cookie.html">Cookie szabályzat</a></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
